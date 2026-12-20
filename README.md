@@ -2,7 +2,7 @@
 
 An end-to-end **FEFO (First-Expired, First-Out)** crop batch and expiry tracking system built with **Supabase (PostgreSQL + Auth)**, a responsive single-file **web dashboard**, and **ESP32 + RC522 RFID** firmware.
 
-> **Live Demo:** `(https://crop-tracker.netlify.app/)` *(Read-only mode available without login; includes a built-in RFID scan simulator.)*
+> **Live Demo:** `( https://crop-tracker.netlify.app/ )` *(Read-only mode available without login)*
 
 ## Features
 
