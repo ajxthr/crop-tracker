@@ -40,7 +40,7 @@ agritrack-rfid/
 3. **Configure the web app:** Open `web/index.html` and set `SUPABASE_URL` and `SUPABASE_ANON_KEY` (publishable key) to your project's values from **Project Settings → API Keys**.
 4. **Run or deploy:** Open `web/index.html` locally in any browser, or drag and drop the `web/` folder onto [Netlify Drop](https://app.netlify.com/drop) for a free HTTPS link.
 
-## Hardware Firmware *(Work in Progress)*
+## Hardware Firmware
 
 The ESP32 firmware in `firmware/agritrack_esp32.ino` is written and ready for hardware assembly and bench testing.
 
